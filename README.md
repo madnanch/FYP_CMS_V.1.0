@@ -310,7 +310,7 @@ The executable is generated at `dist/main.exe` with bundled assets and portable 
 
 ### 👨‍💻 Credits
 
-**Developed by:** Muhammad Adnan Saleem (BC140200545) &nbsp;|&nbsp; **Supervised by:** Asadullah
+**Developed by:** Muhammad Adnan Saleem (BC140200545) &nbsp;|&nbsp; **Supervised by:** Sir Asadullah (Virtual University of Pakistan)
 
 <sub>Final Year Project (FYP) — Clothes Management System v1.0</sub>
 
