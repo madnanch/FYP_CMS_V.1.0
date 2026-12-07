@@ -15,6 +15,16 @@ Built with pure **Python**, **Tkinter**, and **SQLite** — featuring live **Lig
 [![Build](https://img.shields.io/badge/Package-PyInstaller%20EXE-D97706?style=for-the-badge)](#%EF%B8%8F-build-windows-executable)
 
 <p>
+  <a href="https://github.com/madnanch/FYP_CMS_V.1.0/raw/main/dist/main.exe">
+    <img src="https://img.shields.io/badge/⬇%20Direct%20Download-Windows%20(.exe)-059669?style=for-the-badge&logo=windows&logoColor=white" alt="Direct Download Windows EXE" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/madnanch/FYP_CMS_V.1.0/releases">
+    <img src="https://img.shields.io/badge/GitHub%20Releases-v1.0.0-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases" />
+  </a>
+</p>
+
+<p>
   <a href="#-overview">Overview</a> •
   <a href="#-key-features">Features</a> •
   <a href="#%EF%B8%8F-system-architecture">Architecture</a> •
@@ -245,7 +255,20 @@ FYP_CMS_V.1.0/
 
 ## 🚀 Quick Start
 
-### Prerequisites
+### 📥 Option A — Download Standalone Windows App *(No Python Required)*
+
+Download and run the pre-built Windows executable directly:
+
+| Download Source | Link |
+| :--- | :--- |
+| **Direct Download (`main.exe`)** | [Download `dist/main.exe`](https://github.com/madnanch/FYP_CMS_V.1.0/raw/main/dist/main.exe) |
+| **GitHub Releases** | [View Releases (`v1.0.0`)](https://github.com/madnanch/FYP_CMS_V.1.0/releases) |
+
+> **Tip:** Place `main.exe` in its own folder before launching — it automatically creates `clothes_system.db`, `receipts/`, and `reports/` beside the executable.
+
+### 💻 Option B — Run from Source
+
+#### Prerequisites
 - **Python 3.8 or higher** (with Tkinter included — standard on Windows Python installers).
 
 ### 1. Clone & Navigate
